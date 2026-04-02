@@ -1,0 +1,36 @@
+---
+title: "mbX"
+format: html
+---
+
+
+# Setup  
+```{r}
+#| message: false
+#| warning: false
+
+#install.packages("mbX")
+library(readr)
+library(mbX)
+L_file <- read_csv("../data/level-7.csv")
+metadata <- read_csv("../data/metadata_14samp.txt")
+```
+
+  
+```{r}
+ezclean("L_file", "metadata", "p")
+
+ezclean("level-7.csv", "metadata_14samp.txt", "f")
+
+ezclean("level-7.csv", "metadata_14samp.txt", "g")
+
+ezclean("level-7.csv", "metadata_14samp.txt", "s")
+
+```
+
+HH
+
+```{r}
+
+    
+```

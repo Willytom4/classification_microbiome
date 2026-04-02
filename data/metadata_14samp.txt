@@ -1,0 +1,16 @@
+sample-id	SampleType	GIT	GIT_Location
+#q2:types	categorical	categorical	categorical
+Sample1	Rumen_DairyCow	Yes	Foregut
+Sample2	Rumen_DairyCow	Yes	Foregut
+Sample3	Rumen_DairyCow	Yes	Foregut
+Sample4	Pig_Feces	Yes	Hindgut
+Sample5	Pig_Feces	Yes	Hindgut
+Sample6	Pig_Feces	Yes	Hindgut
+Sample7	FDLCattle_Feces	Yes	Hindgut
+Sample8	FDLCattle_Feces	Yes	Hindgut
+Sample9	FDLCattle_Feces	Yes	Hindgut
+Sample10	Silage	No	
+Sample11	Silage	No	
+Sample12	Silage	No	
+Sample13	Human_Feces	Yes	Hindgut
+Sample14	Human_Feces	Yes	Hindgut
